@@ -1,0 +1,21 @@
+docs/source/contributor-guide/expression-audits/math_funcs.md
+  s_343c60b7452279::t_525d96c2861b79 194-195
+docs/source/user-guide/latest/expressions.md
+  s_343c60b7452279::t_525d96c2861b79 470
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "9b6d223293ba5c0161f9ef347f19d7e6addc648f",
+  "prompts": {},
+  "sessions": {
+    "s_343c60b7452279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9caca1eb-4cf4-4bd4-a965-e07103832289",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Shubh Agarwal <iamshubh64@gmail.com>"
+    }
+  }
+}

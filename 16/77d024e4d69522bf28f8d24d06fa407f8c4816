@@ -1,0 +1,21 @@
+native/shuffle/src/partitioners/multi_partition.rs
+  s_343c60b7452279::t_1b05f9b8919902 352-353
+native/spark-expr/src/array_funcs/array_position.rs
+  s_343c60b7452279::t_1b05f9b8919902 92-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "1677d024e4d69522bf28f8d24d06fa407f8c4816",
+  "prompts": {},
+  "sessions": {
+    "s_343c60b7452279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9caca1eb-4cf4-4bd4-a965-e07103832289",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Shubh Agarwal <90893514+Shubh-81@users.noreply.github.com>"
+    }
+  }
+}

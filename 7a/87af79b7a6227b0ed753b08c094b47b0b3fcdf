@@ -1,0 +1,27 @@
+docs/source/contributor-guide/expression-audits/json_funcs.md
+  s_343c60b7452279::t_8d929c5dd6000b 41
+spark/src/test/resources/sql-tests/expressions/json/json_array_length_default.sql
+  s_343c60b7452279::t_8d929c5dd6000b 30
+docs/source/user-guide/latest/compatibility/json.md
+  s_343c60b7452279::t_8d929c5dd6000b 38-43
+spark/src/main/scala/org/apache/comet/serde/json.scala
+  s_343c60b7452279::t_8d929c5dd6000b 31-32,43-44
+docs/source/user-guide/latest/expressions.md
+  s_343c60b7452279::t_8d929c5dd6000b 378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "7a87af79b7a6227b0ed753b08c094b47b0b3fcdf",
+  "prompts": {},
+  "sessions": {
+    "s_343c60b7452279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9caca1eb-4cf4-4bd4-a965-e07103832289",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Shubh Agarwal <90893514+Shubh-81@users.noreply.github.com>"
+    }
+  }
+}

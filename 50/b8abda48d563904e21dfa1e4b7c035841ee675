@@ -1,0 +1,26 @@
+native/spark-expr/src/differential_tests.rs
+  s_343c60b7452279::t_68f0bc8ff4c8ee 1-48,51-57,63-67,69-74,76,78-141
+  s_343c60b7452279::t_068d88ea3f8197 49-50,58-62,68,75,77
+native/spark-expr/src/json_funcs/json_array_length.rs
+  s_343c60b7452279::t_68f0bc8ff4c8ee 1-151
+native/spark-expr/src/lib.rs
+  s_343c60b7452279::t_68f0bc8ff4c8ee 35-36
+native/spark-expr/src/json_funcs/mod.rs
+  s_343c60b7452279::t_68f0bc8ff4c8ee 19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "50b8abda48d563904e21dfa1e4b7c035841ee675",
+  "prompts": {},
+  "sessions": {
+    "s_343c60b7452279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9caca1eb-4cf4-4bd4-a965-e07103832289",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Shubh Agarwal <90893514+Shubh-81@users.noreply.github.com>"
+    }
+  }
+}

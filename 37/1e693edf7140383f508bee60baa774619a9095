@@ -1,0 +1,13 @@
+native/core/src/execution/jni_api.rs
+  ai_agent 66,80
+spark/src/test/resources/sql-tests/expressions/json/json_array_length_default.sql
+  ai_agent 30
+docs/source/user-guide/latest/compatibility/json.md
+  ai_agent 38-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "371e693edf7140383f508bee60baa774619a9095",
+  "prompts": {}
+}
